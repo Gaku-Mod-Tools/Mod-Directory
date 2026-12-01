@@ -32,3 +32,11 @@
 5. 自动发现的新项目需要核实仓库、定位和维护状态。
 6. 未经人工批准，不得自动将新项目加入正式目录。
 7. 不得覆盖项目维护者人工确认的规划与描述。
+
+## 仓库工作流与扫描工具
+
+- 本仓库采用单分支 `main` 模式（无 `dev` 分支）；未经明确授权不得推送远端。
+- `tools/sweep_github.py` 用于社区仓库增量巡检与日期刷新：
+  - `python tools/sweep_github.py --out scan-report.md`：生成供人工审阅的增量扫描报告，**不会**自动修改 `README.md` 条目；支持 `--init-state` 与 `--ignore <owner/repo>`。
+  - `python tools/sweep_github.py --update-dates`：刷新 `README.md` 顶部维护日期及各项目全分支最新提交日期。
+- `.scan-state.json` 与 `scan-report.md`（及 `__pycache__/`、`*.pyc`）均为本地 gitignore 产物，不得提交进仓库。
