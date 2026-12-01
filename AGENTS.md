@@ -37,7 +37,6 @@
 
 - 本仓库采用单分支 `main` 模式（无 `dev` 分支）；未经明确授权不得推送远端。
 - **检查点提交边界**：`feat/<name>` 与 `fix/<name>` 完成一轮修改后自动本地提交保持工作区干净；`main` 分支按审阅与当前任务授权执行本地提交。
-- **PR 规范**：对外或上游协作提交 PR 时，默认不夹带无关本地配置或 `AGENTS.md` 等本地代理规约文档。
 - `tools/sweep_github.py` 用于社区仓库增量巡检与日期刷新：
   - `python tools/sweep_github.py --out scan-report.md`：生成供人工审阅的增量扫描报告，**不会**自动修改 `README.md` 条目；支持 `--init-state` 与 `--ignore <owner/repo>`。
   - `python tools/sweep_github.py --update-dates`：刷新 `README.md` 顶部维护日期及各项目全分支最新提交日期。
