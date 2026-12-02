@@ -165,20 +165,24 @@ def update_readme_dates(
 
         match = ROW_URL_RE.match(line)
         if match:
-            url = match.group(1)
-            try:
-                latest_date = get_latest_branch_date(url)
-            except Exception as exc:
-                latest_date = None
-                warnings.append(f"获取 `{url}` 最新分支时间失败: {exc}")
+            parts = line.split("|")
+            first_cell = parts[1] if len(parts) > 1 else ""
+            urls = re.findall(r"https?://[^)\s]+", first_cell) or [match.group(1)]
+            dates_for_row: list[str] = []
+            for url in urls:
+                try:
+                    latest_date = get_latest_branch_date(url)
+                except Exception as exc:
+                    latest_date = None
+                    warnings.append(f"获取 `{url}` 最新分支时间失败: {exc}")
+                if latest_date:
+                    repo_dates[url] = latest_date
+                    dates_for_row.append(latest_date)
 
-            if latest_date:
-                repo_dates[url] = latest_date
-                parts = line.split("|")
-                if len(parts) >= 6:
-                    parts[-2] = f" {latest_date} "
-                    line = "|".join(parts)
-                    updated_rows += 1
+            if dates_for_row and len(parts) >= 6:
+                parts[-2] = f" {max(dates_for_row)} "
+                line = "|".join(parts)
+                updated_rows += 1
         new_lines.append(line)
 
     readme_path.write_text("\n".join(new_lines) + "\n", encoding="utf-8")
