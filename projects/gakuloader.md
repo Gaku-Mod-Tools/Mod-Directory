@@ -32,9 +32,12 @@
 ## 相关项目与资料
 
 - [项目 README](https://github.com/Gaku-Mod-Tools/GakuLoader)
+- [GakuLoader-API（独立 ABI 契约仓库）](https://github.com/Gaku-Mod-Tools/GakuLoader-API)
+- [GakuMarket（官方插件市场系统插件）](https://github.com/Gaku-Mod-Tools/GakuMarket)
+- [GakuLoader-Registry（插件注册表）](https://github.com/Gaku-Mod-Tools/GakuLoader-Registry)
 - [插件开发指南](https://github.com/Gaku-Mod-Tools/GakuLoader/blob/main/docs/PLUGIN_DEVELOPMENT.md)
 - [插件 API 文档](https://github.com/Gaku-Mod-Tools/GakuLoader/blob/main/wiki/Plugin-API.md)
 - [Issues：问题反馈与功能讨论](https://github.com/Gaku-Mod-Tools/GakuLoader/issues)
 - [Pull Requests：正在进行的代码贡献](https://github.com/Gaku-Mod-Tools/GakuLoader/pulls)
 
-**依赖此宿主的项目：** [GakuMotion](gakumotion.md)、GakuAudio、VideoExporter、ScreenshotManager、GakuAutoTools、GakuActors、GakuSMM、GakuSRM、GakuFSR4 等。
+**依赖此宿主的项目：** [GakuMotion](gakumotion.md)、GakuMarket、GakuAudio、VideoExporter、ScreenshotManager、GakuAutoTools、GakuLocalifyReHost、GakuActors、GakuSMM、GakuSRM、GakuFSR4 等。
