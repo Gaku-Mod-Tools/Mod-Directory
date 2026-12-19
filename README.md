@@ -48,7 +48,7 @@
 | [GakuenMME](https://github.com/croakfang/GakuenMME) | 面向 MikuMikuDance 的《学园偶像大师》风格 HLSL 着色器。 | — | 2026-03-12 |
 | [Gakumas Photo Studio](https://github.com/JayAlbertZhao/gakumas-photo-studio) | 基于 Unity / Tuanjie 的角色动画与场景渲染工具库（UPM 包 `Gakumas.Toolkit`）及预览应用。 | — | 2026-09-27 |
 | [Gakumas Player](https://github.com/a1415102876-alt/Gakumas-Player) | 运行在浏览器中的 WebGL 3D 剧情播放器，支持 Beat 脚本演出、可视化编辑及角色动作/表情驱动。 | — | 2026-12-17 |
-| [AL-1Skiedo/gakumas-core](https://github.com/AL-1Skiedo/gakumas-core) | 将明文 `UnityFS` Live 演出资产离线提取并重建为独立 Unity 6 URP 演出工程的批处理转换管线（AGPL-3.0）。 | — | 2026-12-19 |
+| [gakumas-core](https://github.com/AL-1Skiedo/gakumas-core) | 独立开源（AGPL-3.0）的 Unity 6 URP Live 演出批量转换管线，支持将明文 UnityFS 演出资产（Timeline、角色物理、灯光、镜头与特效）离线提取并重建为独立 Unity 工程。（独立上游，不依赖 `GakuLoader`） | — | 2026-12-19 |
 | [Gakumas-3D](https://github.com/storyxy3/Gakumas-3D) | Unity 6000.0.77f1 Live 渲染工程骨架，保留结构元数据与部分重建的 VL 渲染方法体研究。 | — | 2026-11-10 |
 
 ### 画质、显示与本地化

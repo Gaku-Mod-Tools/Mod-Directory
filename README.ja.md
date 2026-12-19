@@ -48,6 +48,7 @@
 | [GakuenMME](https://github.com/croakfang/GakuenMME) | MikuMikuDance 向けの『学園アイドルマスター』風 HLSL シェーダー。 | — | 2026-03-12 |
 | [Gakumas Photo Studio](https://github.com/JayAlbertZhao/gakumas-photo-studio) | Unity / Tuanjie ベースのキャラクターアニメーション・シーンレンダリングツールライブラリ（UPM パッケージ `Gakumas.Toolkit`）およびプレビューアプリ。 | — | 2026-09-27 |
 | [Gakumas Player](https://github.com/a1415102876-alt/Gakumas-Player) | ブラウザ上で動作する WebGL 3D ストーリープレイヤー。Beat スクリプト演出、ビジュアル編集、キャラクターモーション／表情駆動に対応。 | — | 2026-12-08 |
+| [gakumas-core](https://github.com/AL-1Skiedo/gakumas-core) | 独立オープンソース（AGPL-3.0）の Unity 6 URP ライブ演出一括変換パイプライン。平文 UnityFS ライブ資産（Timeline・キャラ物理揺れ・照明・カメラ・VFX）をオフライン抽出して独立 Unity プロジェクトへ再構築。（独立上流、`GakuLoader` 不要） | — | 2026-12-19 |
 
 ### 画質・表示・ローカライズ
 

@@ -48,6 +48,7 @@ Projects do not need to belong to the `Gaku-Mod-Tools` organization or depend on
 | [GakuenMME](https://github.com/croakfang/GakuenMME) | *Gakuen Idolmaster*-style HLSL shaders for MikuMikuDance. | — | 2026-03-12 |
 | [Gakumas Photo Studio](https://github.com/JayAlbertZhao/gakumas-photo-studio) | Unity / Tuanjie-based character animation and scene rendering toolkit (UPM package `Gakumas.Toolkit`) and preview application. | — | 2026-09-27 |
 | [Gakumas Player](https://github.com/a1415102876-alt/Gakumas-Player) | Browser-based WebGL 3D story player supporting Beat script staging, visual editing, and character motion/expression driving. | — | 2026-12-08 |
+| [gakumas-core](https://github.com/AL-1Skiedo/gakumas-core) | Standalone open-source (AGPL-3.0) Unity 6 URP Live batch conversion pipeline that extracts and rebuilds plaintext UnityFS Live assets (Timeline, actor swing physics, lighting, camera, and VFX) into an independent Unity project. (Standalone upstream; does not require `GakuLoader`) | — | 2026-12-19 |
 
 ### Graphics, Display & Localization
 
