@@ -2,7 +2,7 @@
 
 # Gaku-Mod-Tools 模组目录
 
-> 最后维护时间：2026-12-19
+> 最后维护时间：2026-12-21
 
 面向《学园偶像大师》（学園アイドルマスター / Gakuen IDOLM@STER）PC DMM 版的开源模组、插件、加载器及开发工具社区目录。
 
@@ -19,7 +19,7 @@
 | [GakuLoader](https://github.com/Gaku-Mod-Tools/GakuLoader) | 面向 PC DMM 版的原生 DLL 插件加载器（`version.dll`），提供插件发现、生命周期管理及共享宿主服务。 | [详情页](projects/gakuloader.md) | 2026-12-18 |
 | [GakuLoader-API](https://github.com/Gaku-Mod-Tools/GakuLoader-API) | 从 `GakuLoader` 独立提取的 MIT 许可 C11/C++ 插件 ABI 头文件契约仓库（Single Source of Truth）。 | — | 2026-12-18 |
 | [GakuMarket](https://github.com/Gaku-Mod-Tools/GakuMarket) | `GakuLoader` 官方系统插件（`gaku.market`），提供多源插件目录聚合、镜像路由、Ed25519 校验与依赖冲突解析。（依赖 `GakuLoader`） | — | 2026-12-10 |
-| [GakuLoader-Registry](https://github.com/Gaku-Mod-Tools/GakuLoader-Registry) | `GakuLoader` 插件市场的官方与精选插件注册表，含校验工具与 GitHub Topic 发现快照。 | — | 2026-12-19 |
+| [GakuLoader-Registry](https://github.com/Gaku-Mod-Tools/GakuLoader-Registry) | `GakuLoader` 插件市场的官方与精选插件注册表，含校验工具与 GitHub Topic 发现快照。 | — | 2026-12-21 |
 | [Gakumas Localify RE](https://github.com/chihya72/gkms-localify-dmm-RE) / [crested-ezios Fork](https://github.com/crested-ezios/gkms-localify-dmm-RE) | 面向 PC DMM 版的插件框架（`version.dll`），提供 `Ctrl+U` 游戏内面板、插件库管理及内置字体/日志能力（含 `GakuLocalifyReHost` 兼容适配分支）。 | — | 2026-12-14 |
 | [GakuLocalifyReHost](https://github.com/crested-ezios/GakuLocalifyReHost) | 标准 `GakuLoader` ABI v1 宿主插件，在宿主内运行 `gkms-localify-dmm-RE` 托管运行时与原生浮层。（依赖 `GakuLoader`） | — | 2026-12-10 |
 | [Gakumas Mod Runtime](https://github.com/chihya72/gakumas-mod-runtime) | 独立的本地 AssetBundle 加载与管理插件，支持服装、发型、模型及贴图等视觉资产替换。 | — | 2026-09-10 |
@@ -28,16 +28,16 @@
 
 | 项目 | 定位与关系 | 详情 | 最新更新时间 |
 | :--- | :--- | :--- | :--- |
-| [GakuMotion](https://github.com/crested-ezios/GakuMotion) / [54yq Fork](https://github.com/54yq/GakuMotion) | 基于 GakuLoader 的游戏原生演出扩展，支持 MMD/VMD 动作回放、面部表情、自由运镜、WAV 音频同步、多人演出及舞台扩展。 | [详情页](projects/gakumotion.md) | 2026-12-19 |
+| [GakuMotion](https://github.com/crested-ezios/GakuMotion) / [54yq Fork](https://github.com/54yq/GakuMotion) | 基于 GakuLoader 的游戏原生演出扩展，支持 MMD/VMD 动作回放、面部表情、自由运镜、WAV 音频同步、多人演出及舞台扩展。 | [详情页](projects/gakumotion.md) | 2026-12-21 |
 | [GakuAudio](https://github.com/crested-ezios/GakuAudio) | 基于 GakuLoader 的原生音频能力插件（`gakuaudio.core/v1`），提供多格式本地音频解码、实时 DSP 空间音效与离线混音渲染。（依赖 `GakuLoader`） | — | 2026-12-10 |
 | [VideoExporter](https://github.com/crested-ezios/VideoExporter) | 基于 GakuLoader v1 的锁步视频录制与 FFmpeg 编码导出插件，支持高精度离线演出成片录制。（依赖 `GakuLoader`） | — | 2026-12-18 |
 | [ScreenshotManager](https://github.com/crested-ezios/ScreenshotManager) | 基于 GakuLoader v1 的离屏/Present 截图捕获与 ACES Alpha 透明通道提取插件。（依赖 `GakuLoader`） | — | 2026-12-10 |
 | [GakuBurstBridge](https://github.com/crested-ezios/GakuBurstBridge) | GakuMotion 的可选原生物理伴生库，将外部动作姿态传递给 Unity Burst Swing 动画流以驱动官方头发和裙摆解算。 | — | 2026-12-18 |
-| [GakuStage](https://github.com/54yq/GakuStage) | 基于 GakuLoader 的 3D Live 舞台宿主与控制台插件。（依赖 `GakuLoader`） | — | 2026-12-19 |
+| [GakuStage](https://github.com/54yq/GakuStage) | 基于 GakuLoader 的 3D Live 舞台宿主与控制台插件。（依赖 `GakuLoader`） | — | 2026-12-20 |
 | [GakuLTM](https://github.com/yunjiansky-a11y/GakuLTM) | 基于 GakuLoader 的 Live 灯光时间轴插件，支持按 `GakuMotion` 时间轴打灯光关键帧、独立灯组及与 Blender 互换预设。（依赖 `GakuLoader`） | — | 2026-12-14 |
 | [GakuActors](https://github.com/54yq/GakuActors) / [crested-ezios Fork](https://github.com/crested-ezios/GakuActors) | 独立的 GakuLoader 场景人物管理插件，提供人物目录、头身预设、场景名单和实验性的独立人物加载。（依赖 `GakuLoader`） | — | 2026-12-19 |
-| [GakuSMM](https://github.com/yunjiansky-a11y/GakuSMM) | 基于 GakuLoader 的场景模型管理插件，支持场景对象分类扫描、搜索、隐藏恢复与画面划选。（依赖 `GakuLoader`） | — | 2026-12-19 |
-| [GakuSRM](https://github.com/yunjiansky-a11y/GakuSRM) | `GakuSMM` 后继升级版场景资源管理插件，新增 317 个游戏音效试听与跟随 `GakuMotion` 播放时间触发的音效时轴。（依赖 `GakuLoader`） | — | 2026-12-19 |
+| [GakuSMM](https://github.com/yunjiansky-a11y/GakuSMM) | 基于 GakuLoader 的场景模型管理插件，支持场景对象分类扫描、搜索、隐藏恢复与画面划选。（依赖 `GakuLoader`） | — | 2026-12-20 |
+| [GakuSRM](https://github.com/yunjiansky-a11y/GakuSRM) | `GakuSMM` 后继升级版场景资源管理插件，新增 317 个游戏音效试听与跟随 `GakuMotion` 播放时间触发的音效时轴。（依赖 `GakuLoader`） | — | 2026-12-20 |
 
 ### 模型、服装与离线创作工具
 
@@ -47,17 +47,18 @@
 | [Gakumas-PMX-Export](https://github.com/mr-quinn33/Gakumas-PMX-Export) | 用于将学马仕角色与游戏模型导出为 `.pmx` 文件的 Unity 工程。（仓库已失效） | — | 已失效 |
 | [GakuenMME](https://github.com/croakfang/GakuenMME) | 面向 MikuMikuDance 的《学园偶像大师》风格 HLSL 着色器。 | — | 2026-03-12 |
 | [Gakumas Photo Studio](https://github.com/JayAlbertZhao/gakumas-photo-studio) | 基于 Unity / Tuanjie 的角色动画与场景渲染工具库（UPM 包 `Gakumas.Toolkit`）及预览应用。 | — | 2026-09-27 |
-| [Gakumas Player](https://github.com/a1415102876-alt/Gakumas-Player) | 运行在浏览器中的 WebGL 3D 剧情播放器，支持 Beat 脚本演出、可视化编辑及角色动作/表情驱动。 | — | 2026-12-17 |
+| [Gakumas Player](https://github.com/a1415102876-alt/Gakumas-Player) | 运行在浏览器中的 WebGL 3D 剧情播放器，支持 Beat 脚本演出、可视化编辑及角色动作/表情驱动。 | — | 2026-12-21 |
 | [gakumas-core](https://github.com/AL-1Skiedo/gakumas-core) | 独立开源（AGPL-3.0）的 Unity 6 URP Live 演出批量转换管线，支持将明文 UnityFS 演出资产（Timeline、角色物理、灯光、镜头与特效）离线提取并重建为独立 Unity 工程。（独立上游，不依赖 `GakuLoader`） | — | 2026-12-19 |
-| [Gakumas-3D](https://github.com/storyxy3/Gakumas-3D) | Unity 6000.0.77f1 Live 渲染工程骨架，保留结构元数据与部分重建的 VL 渲染方法体研究。 | — | 2026-11-10 |
+| [gakuverse](https://github.com/storyxy3/gakuverse) / [Gakumas-master](https://github.com/storyxy3/Gakumas-master) | 非官方 3D Live 演出播放器，支持拍照、调镜头并运行 `GakuLoader` 官方插件（含自动更新的演出资料索引仓库）。 | — | 2026-12-21 |
 
 ### 画质、显示与本地化
 
 | 项目 | 定位与关系 | 详情 | 最新更新时间 |
 | :--- | :--- | :--- | :--- |
-| [gkms-localify-dmm](https://git.chinosk6.cn/chinosk/gkms-localify-dmm) / [GakuLoader 插件版 (hosted)](https://gitee.com/Abstergo_Ezios/gkms-localify-dmm) | PC DMM 本地化与功能增强模组（含独立版上游与重构后的 `GakuLoader` 插件版分支，支持文本/贴图替换、多插件共存与服务导出）。 | — | 2026-12-18 |
+| [gkms-localify-dmm](https://git.chinosk6.cn/chinosk/gkms-localify-dmm) / [GakuLoader 插件版 (hosted)](https://gitee.com/Abstergo_Ezios/gkms-localify-dmm) | PC DMM 本地化与功能增强模组（含独立版上游与重构后的 `GakuLoader` 插件版分支，支持文本/贴图替换、多插件共存与服务导出）。 | — | 2026-12-21 |
 | [Gakumas Localify 官方插件库](https://github.com/chihya72/gkms-localify-dmm-RE-official-plugins) | `Gakumas Localify RE` 官方 14 个插件的源码与订阅源（含汉化文本/贴图、帧率、画质、窗口、物理、镜头、Live 解锁等）。（依赖 `Gakumas Localify RE`） | — | 2026-12-14 |
 | [Gakumas Localify RE pm 个人插件库](https://github.com/chihya72/gkms-localify-dmm-RE-plugins-pm) | `pm` 维护的 RE 开源插件订阅源，包含 DLSS 5 神经渲染实验版（`pm.dlss5`）与游戏内照片替换支持（`pm.photoswap`）。（依赖 `Gakumas Localify RE`） | — | 2026-12-14 |
+| [zaevi/gakumas-re-plugins](https://github.com/zaevi/gakumas-re-plugins) | 面向 `Gakumas Localify RE` 的界面增强插件订阅源（培育周数与审查基准、回忆卡 HIF 图标、回忆按技能卡排序）。（依赖 `Gakumas Localify RE`） | — | 2026-12-20 |
 | [GkmSuite](https://github.com/yumiaomaio/GkmSuite) | PC 端横屏适配与画质增强插件（`winmm.dll` 注入，含录制子系统）。 | — | 2026-12-12 |
 | [GakuFSR4](https://github.com/otokuso/GakuFSR4) | 基于 GakuLoader 的 AMD FSR 4 超分与帧生成实验插件，将 DX11 渲染信息桥接至 DX12 执行缩放与插帧。（依赖 `GakuLoader`） | — | 2026-11-20 |
 | [GakuMas-TL](https://github.com/ImaterialC/GakuMas-TL) | 面向 PC DMM 版的贴图翻译资源仓库。 | — | 2025-03-20 |
@@ -101,20 +102,20 @@
 
 | 项目 | 定位与关系 | 详情 | 最新更新时间 |
 | :--- | :--- | :--- | :--- |
-| [MaaGakumasu](https://github.com/SuperWaterGod/MaaGakumasu) | 基于 MaaFramework 的自动化助手，支持日常收菜、培育与偶像之路，适配 PC DMM 版与模拟器。 | — | 2026-12-15 |
+| [MaaGakumasu](https://github.com/SuperWaterGod/MaaGakumasu) | 基于 MaaFramework 的自动化助手，支持日常收菜、培育与偶像之路，适配 PC DMM 版与模拟器。 | — | 2026-12-20 |
 | [Gakumas_Helper](https://github.com/Kirinigh/Gakumas_Helper) | 面向 Windows DMM PC 版测试与优化的日常、培育及竞技场胜率选敌辅助脚本。（衍生自 `MaaGakumasu`） | — | 2026-12-15 |
 | [kotones-auto-assistant (kaa)](https://github.com/XcantloadX/kotones-auto-assistant) | 自动日常与培育脚本，支持 PC DMM 版与模拟器运行。 | — | 2026-12-14 |
 | [gakumas-assistant](https://github.com/skyfsj/gakumas-assistant) | 基于 YOLO 与 OCR 的自动化辅助工具，支持 Windows PC / DMM 模式及脱离 DMMPlayer 启动。 | — | 2026-05-27 |
 | [hiro-gakumas-hero](https://github.com/matto49/hiro-gakumas-hero) | 基于大语言模型视觉识别与决策的自动打牌/培育工程框架，支持 Windows DMM 版。 | — | 2026-12-16 |
-| [gakumas-rehearsal-automation](https://github.com/Taka499/gakumas-rehearsal-automation) | 面向 DMM 版《学园偶像大师》的竞技场演习后台自动截图工具。 | — | 2026-11-28 |
+| [gakumas-rehearsal-automation](https://github.com/Taka499/gakumas-rehearsal-automation) | 面向 DMM 版《学园偶像大师》的竞技场演习后台自动截图工具。 | — | 2026-12-21 |
 | [MaaGakumas](https://github.com/KiraKasumi/MaaGakumas) | 基于 MaaFramework（Windows Win32 控制器）的自动化模块，为 GakumasBench 提供 LLM 强化学习与基准测试环境交互支持。 | — | 2026-11-25 |
 | [GakuAutoTools](https://github.com/crested-ezios/GakuAutoTools) | 基于 GakuLoader ABI v1 的后台自动化、虚拟输入、UI 探测、动态 stdio MCP 服务与声明式流程运行器。（依赖 `GakuLoader`） | — | 2026-12-14 |
 | [ghl-maa-bridge](https://github.com/yzhouwang/ghl-maa-bridge) | 将 GHL（Gakumas Headless Lab）策略与决策器实时桥接至 `MaaGakumasu` 的实时通信与卡组账本工具。（配合 `MaaGakumasu`） | — | 2026-11-29 |
 | [Gakumancy](https://github.com/minase-chihiro/gakumancy) | 面向《学园偶像大师》DMM PC 版的桌面助手，提供一键日常、自动育成、研修与偶像之路功能。 | — | 2026-12-09 |
 | [Gakumas-State](https://github.com/sino87/Gakumas-State) | 用于读取《学园偶像大师》DMM 版当前界面与游玩状态的 C# 开发库。 | — | 2026-12-16 |
-| [gakumas-pilot](https://github.com/huochai67/gakumas-pilot) | 面向 DMM 版的 0-LLM 高速自动化工具（Rust 单核 + Tauri 2 GUI + Lua 5.4 热重载 + BepInEx 6 桥接插件）。 | — | 2026-12-19 |
+| [gakumas-pilot](https://github.com/huochai67/gakumas-pilot) | 面向 DMM 版的 0-LLM 高速自动化工具（Rust 单核 + Tauri 2 GUI + Lua 5.4 热重载 + BepInEx 6 桥接插件）。 | — | 2026-12-20 |
 | [GKMSMainWheel](https://github.com/yuzeis/GKMSMainWheel) | 学马仕考试引擎与 C++ 原生核心、培育模拟器（`GKMSPS`）、出牌网络（`GKMSUINet`）及统一分享码工具集。 | — | 2026-12-09 |
-| [shedaniel/gakumas](https://github.com/shedaniel/gakumas) | 面向无头 Linux 环境的 DMM PC 版机器学习自动游玩与实时 AI 顾问（含 Rust 考试引擎与 Proton 宿主控制）。 | — | 2026-12-19 |
+| [shedaniel/gakumas](https://github.com/shedaniel/gakumas) | 面向无头 Linux 环境的 DMM PC 版机器学习自动游玩与实时 AI 顾问（含 Rust 考试引擎与 Proton 宿主控制）。 | — | 2026-12-21 |
 
 ---
 
