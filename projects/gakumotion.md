@@ -5,7 +5,9 @@
 
 **项目仓库：** [GakuMotion](https://github.com/crested-ezios/GakuMotion)  
 **主要维护者：** [crested-ezios](https://github.com/crested-ezios)  
-**发行状态：** 开发者预览
+**版本下载：** [正式版](https://github.com/crested-ezios/GakuMotion/releases/latest) · [全部版本（含 Beta）](https://github.com/crested-ezios/GakuMotion/releases)
+
+如需测试版，请在上游发布列表中选择标记为 **Pre-release** 的 Beta 条目，下载其 Assets 中的安装包。
 
 ## 开发线
 
@@ -13,6 +15,7 @@
 |---|---|
 | [main](https://github.com/crested-ezios/GakuMotion/tree/main) | 正式发行主线 |
 | [dev](https://github.com/crested-ezios/GakuMotion/tree/dev) | 持续集成与功能开发 |
+| [beta](https://github.com/crested-ezios/GakuMotion/tree/beta) | Beta 开发分支，已发布版本的源码以对应发布标签为准 |
 
 ## 社区路线图
 
@@ -22,16 +25,14 @@
 |---|---|---|
 | 动作重定向 | 持续改进 | [相关 Issues](https://github.com/crested-ezios/GakuMotion/issues) |
 | 面部与口型 | 持续改进 | 欢迎补充 |
-| 多人演出 | 开发与验收中 | 主仓库、[54yq/GakuMotion](https://github.com/54yq/GakuMotion) |
-| 舞台与灯光 | 实验探索 | 主仓库、[54yq/GakuMotion](https://github.com/54yq/GakuMotion) |
+| 多人演出 | 开发与验收中 | [上游 Issues](https://github.com/crested-ezios/GakuMotion/issues) |
+| 舞台与灯光 | 实验探索 | [上游 Issues](https://github.com/crested-ezios/GakuMotion/issues) |
 | 外部演出控制 | 接口开发中 | 欢迎补充 |
 | 用户界面 | 交互设计与技术探索 | 欢迎补充 |
 
-## 活跃 Fork 与衍生项目
+## 历史备份
 
-| Fork | 维护者 | 主要探索方向 | 开发入口 |
-|---|---|---|---|
-| [54yq/GakuMotion](https://github.com/54yq/GakuMotion) | [54yq](https://github.com/54yq) | 多人演出、Live 接管、动作校正与原生物理研究 | [main](https://github.com/54yq/GakuMotion/tree/main) |
+[54yq/GakuMotion](https://github.com/54yq/GakuMotion) 仅作历史备份，已停止独立维护。请在上游仓库跟踪 Beta 更新、反馈问题和提交改动。
 
 ## 如何参与
 
