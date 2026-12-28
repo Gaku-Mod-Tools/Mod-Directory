@@ -2,7 +2,7 @@
 
 # Gaku-Mod-Tools MOD ディレクトリ
 
-> 最終更新日：2026-12-10
+> 最終更新日：2026-12-27
 
 『学園アイドルマスター』（PC DMM版）向けのオープンソース MOD、プラグイン、ローダー、および開発ツールのコミュニティディレクトリです。
 
@@ -28,14 +28,14 @@
 
 | プロジェクト | 位置づけ・関係性 | 詳細 | 最終更新日 |
 | :--- | :--- | :--- | :--- |
-| [GakuMotion](https://github.com/crested-ezios/GakuMotion) / [54yq Fork](https://github.com/54yq/GakuMotion) / [MyuriKanao Fork](https://github.com/MyuriKanao/GakuMotion) | GakuLoader ベースのネイティブ演出拡張。MMD/VMD モーション再生、表情、自由カメラ、WAV 音声同期、複数人ライブ演出、ステージ拡張に対応。 | [詳細ページ](projects/gakumotion.md) | 2026-12-02 |
+| [GakuMotion](https://github.com/crested-ezios/GakuMotion) | MMD/VMD 再生、複数人の演出、表情、カメラ操作、音声同期に対応する GakuLoader プラグイン。正式版とベータ版は[本家のリリース一覧](https://github.com/crested-ezios/GakuMotion/releases)で配布。 | [詳細ページ](projects/gakumotion.md) | 2026-12-27 |
 | [GakuAudio](https://github.com/crested-ezios/GakuAudio) | GakuLoader ベースのネイティブ音声プラグイン（`gakuaudio.core/v1`）。マルチ形式ローカル音声デコード、リアルタイム空間 DSP エフェクト、オフラインミキシング・レンダリングを提供。（要 `GakuLoader`） | — | 2026-12-09 |
 | [VideoExporter](https://github.com/crested-ezios/VideoExporter) | GakuLoader v1 ベースのロックステップ録画＆FFmpeg エンコード書き出しプラグイン。高精度なオフライン演出動画出力に対応。（要 `GakuLoader`） | — | 2026-12-09 |
 | [ScreenshotManager](https://github.com/crested-ezios/ScreenshotManager) | GakuLoader v1 ベースのオフスクリーン／Present 撮影および ACES アルファ透過チャンネル抽出プラグイン。（要 `GakuLoader`） | — | 2026-12-09 |
 | [GakuBurstBridge](https://github.com/crested-ezios/GakuBurstBridge) | `GakuMotion` 向けの任意導入ネイティブ物理コンパニオンライブラリ。外部モーション姿勢を Unity Burst Swing アニメーションストリームへ渡し、公式の髪・スカート物理を駆動。 | — | 2026-12-09 |
-| [GakuStage](https://github.com/54yq/GakuStage) | GakuLoader ベースの 3D ライブステージホスト＆コントロールパネルプラグイン。（要 `GakuLoader`） | — | 2026-12-10 |
+| [GakuStage](https://github.com/54yq/GakuStage) | 撮影モードでゲーム内のライブを再生する GakuLoader プラグイン。アイドルや歌唱バージョンの変更、自由なカメラ操作、リアルタイム録画、2 言語の歌詞付き MV 出力に対応。 | — | 2026-12-27 |
 | [GakuLTM](https://github.com/yunjiansky-a11y/GakuLTM) | GakuLoader ベースのライブ照明タイムラインプラグイン。`GakuMotion` タイムラインに沿った照明キーフレーム設定、独立ライトグループ、Blender とのプリセット相互交換に対応。（要 `GakuLoader`） | — | 2026-12-08 |
-| [GakuActors](https://github.com/54yq/GakuActors) / [crested-ezios Fork](https://github.com/crested-ezios/GakuActors) | 独立した GakuLoader シーンアクター管理プラグイン。キャラクター一覧、頭身プリセット、シーン名簿、実験的な独立キャラクター読み込みを提供。（要 `GakuLoader`） | — | 2026-12-01 |
+| [GakuActors](https://github.com/54yq/GakuActors) / [crested-ezios Fork](https://github.com/crested-ezios/GakuActors) | 衣装のコーディネート、外部モデルの読み込み、撮影やライブでの複数人の立ち位置調整に対応する GakuLoader プラグイン。 | — | 2026-12-27 |
 | [GakuSMM](https://github.com/yunjiansky-a11y/GakuSMM) | GakuLoader ベースのシーンモデル管理プラグイン。シーンオブジェクトの分類スキャン、検索、非表示／復元、画面ドラッグ選択に対応。（要 `GakuLoader`） | — | 2026-12-05 |
 | [GakuSRM](https://github.com/yunjiansky-a11y/GakuSRM) | `GakuSMM` の後継アップグレード版シーンリソース管理プラグイン。317 種類のゲーム内 SE 試聴と、`GakuMotion` 再生時間に連動する SE タイムラインを追加。（要 `GakuLoader`） | — | 2026-12-05 |
 

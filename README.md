@@ -28,14 +28,14 @@
 
 | 项目 | 定位与关系 | 详情 | 最新更新时间 |
 | :--- | :--- | :--- | :--- |
-| [GakuMotion](https://github.com/crested-ezios/GakuMotion) / [54yq Fork](https://github.com/54yq/GakuMotion) | 基于 GakuLoader 的游戏原生演出扩展，支持 MMD/VMD 动作回放、面部表情、自由运镜、WAV 音频同步、多人演出及舞台扩展。 | [详情页](projects/gakumotion.md) | 2026-12-27 |
+| [GakuMotion](https://github.com/crested-ezios/GakuMotion) | 基于 GakuLoader 的 MMD/VMD 演出插件，支持多人演出、表情、运镜和音频同步。正式版和 Beta 均在[上游 Releases](https://github.com/crested-ezios/GakuMotion/releases) 发布。 | [详情页](projects/gakumotion.md) | 2026-12-27 |
 | [GakuAudio](https://github.com/crested-ezios/GakuAudio) | 基于 GakuLoader 的原生音频能力插件（`gakuaudio.core/v1`），提供多格式本地音频解码、实时 DSP 空间音效与离线混音渲染。（依赖 `GakuLoader`） | — | 2026-12-10 |
 | [VideoExporter](https://github.com/crested-ezios/VideoExporter) | 基于 GakuLoader v1 的锁步视频录制与 FFmpeg 编码导出插件，支持高精度离线演出成片录制。（依赖 `GakuLoader`） | — | 2026-12-18 |
 | [ScreenshotManager](https://github.com/crested-ezios/ScreenshotManager) | 基于 GakuLoader v1 的离屏/Present 截图捕获与 ACES Alpha 透明通道提取插件。（依赖 `GakuLoader`） | — | 2026-12-10 |
 | [GakuBurstBridge](https://github.com/crested-ezios/GakuBurstBridge) | GakuMotion 的可选原生物理伴生库，将外部动作姿态传递给 Unity Burst Swing 动画流以驱动官方头发和裙摆解算。 | — | 2026-12-18 |
-| [GakuStage](https://github.com/54yq/GakuStage) | 基于 GakuLoader 的 3D Live 舞台宿主与控制台插件。（依赖 `GakuLoader`） | — | 2026-12-27 |
+| [GakuStage](https://github.com/54yq/GakuStage) | 基于 GakuLoader，在摄影模式中播放原生 Live，支持更换角色与演唱版本、自由运镜、实时录像和双语歌词 MV 导出。 | — | 2026-12-27 |
 | [GakuLTM](https://github.com/yunjiansky-a11y/GakuLTM) | 基于 GakuLoader 的 Live 灯光时间轴插件，支持按 `GakuMotion` 时间轴打灯光关键帧、独立灯组及与 Blender 互换预设。（依赖 `GakuLoader`） | — | 2026-12-24 |
-| [GakuActors](https://github.com/54yq/GakuActors) / [crested-ezios Fork](https://github.com/crested-ezios/GakuActors) | 独立的 GakuLoader 场景人物管理插件，提供人物目录、头身预设、场景名单和实验性的独立人物加载。（依赖 `GakuLoader`） | — | 2026-12-27 |
+| [GakuActors](https://github.com/54yq/GakuActors) / [crested-ezios Fork](https://github.com/crested-ezios/GakuActors) | 基于 GakuLoader 的人物管理插件，支持造型搭配、外部模型导入，以及摄影和 Live 中的多人站位编排。 | — | 2026-12-27 |
 | [GakuSMM](https://github.com/yunjiansky-a11y/GakuSMM) | 基于 GakuLoader 的场景模型管理插件，支持场景对象分类扫描、搜索、隐藏恢复与画面划选。（依赖 `GakuLoader`） | — | 2026-12-24 |
 | [GakuSRM](https://github.com/yunjiansky-a11y/GakuSRM) | `GakuSMM` 后继升级版场景资源管理插件，新增 317 个游戏音效试听与跟随 `GakuMotion` 播放时间触发的音效时轴。（依赖 `GakuLoader`） | — | 2026-12-24 |
 

@@ -2,7 +2,7 @@
 
 # Gaku-Mod-Tools Mod Directory
 
-> Last updated: 2026-12-10
+> Last updated: 2026-12-27
 
 A community directory of open-source mods, plugins, loaders, and development tools for *Gakuen Idolmaster* (PC DMM) (学園アイドルマスター / Gakuen IDOLM@STER).
 
@@ -28,14 +28,14 @@ Projects do not need to belong to the `Gaku-Mod-Tools` organization or depend on
 
 | Project | Role & Relationship | Details | Last Updated |
 | :--- | :--- | :--- | :--- |
-| [GakuMotion](https://github.com/crested-ezios/GakuMotion) / [54yq Fork](https://github.com/54yq/GakuMotion) / [MyuriKanao Fork](https://github.com/MyuriKanao/GakuMotion) | `GakuLoader`-based native performance extension supporting MMD/VMD motion playback, facial expressions, free camera control, WAV audio sync, multi-idol performances, and stage extensions. | [Details](projects/gakumotion.md) | 2026-12-02 |
+| [GakuMotion](https://github.com/crested-ezios/GakuMotion) | GakuLoader plugin for MMD/VMD playback, multi-idol performances, facial expressions, camera control and audio sync. Find stable and beta builds on the [upstream Releases page](https://github.com/crested-ezios/GakuMotion/releases). | [Details](projects/gakumotion.md) | 2026-12-27 |
 | [GakuAudio](https://github.com/crested-ezios/GakuAudio) | `GakuLoader`-based native audio capability plugin (`gakuaudio.core/v1`) providing multi-format local audio decoding, real-time spatial DSP effects, and offline audio mixing/rendering. (Requires `GakuLoader`) | — | 2026-12-09 |
 | [VideoExporter](https://github.com/crested-ezios/VideoExporter) | `GakuLoader` v1 lockstep video recording and FFmpeg encoding export plugin for high-precision offline performance video capture. (Requires `GakuLoader`) | — | 2026-12-09 |
 | [ScreenshotManager](https://github.com/crested-ezios/ScreenshotManager) | `GakuLoader` v1 offscreen/Present screenshot capture and ACES alpha matte extraction plugin. (Requires `GakuLoader`) | — | 2026-12-09 |
 | [GakuBurstBridge](https://github.com/crested-ezios/GakuBurstBridge) | Optional native physics companion library for `GakuMotion` that forwards external motion poses into the Unity Burst Swing animation stream to drive official hair and skirt physics. | — | 2026-12-09 |
-| [GakuStage](https://github.com/54yq/GakuStage) | `GakuLoader`-based 3D Live stage host and control panel plugin. (Requires `GakuLoader`) | — | 2026-12-10 |
+| [GakuStage](https://github.com/54yq/GakuStage) | GakuLoader plugin for playing native Live performances in Photo mode. Switch idols and vocals, control the camera, record in real time or export music videos with bilingual lyrics. | — | 2026-12-27 |
 | [GakuLTM](https://github.com/yunjiansky-a11y/GakuLTM) | `GakuLoader`-based Live lighting timeline plugin supporting lighting keyframes synchronized with the `GakuMotion` timeline, independent light groups, and preset exchange with Blender. (Requires `GakuLoader`) | — | 2026-12-08 |
-| [GakuActors](https://github.com/54yq/GakuActors) / [crested-ezios Fork](https://github.com/crested-ezios/GakuActors) | Standalone `GakuLoader` scene actor management plugin providing character catalogs, head/body presets, scene rosters, and experimental standalone actor loading. (Requires `GakuLoader`) | — | 2026-12-01 |
+| [GakuActors](https://github.com/54yq/GakuActors) / [crested-ezios Fork](https://github.com/crested-ezios/GakuActors) | GakuLoader plugin for styling idols, importing external models and arranging multiple performers in Photo and Live modes. | — | 2026-12-27 |
 | [GakuSMM](https://github.com/yunjiansky-a11y/GakuSMM) | `GakuLoader`-based scene model management plugin supporting categorized scene object scanning, search, hide/restore, and marquee selection. (Requires `GakuLoader`) | — | 2026-12-05 |
 | [GakuSRM](https://github.com/yunjiansky-a11y/GakuSRM) | Upgraded successor to `GakuSMM` for scene resource management, adding preview playback for 317 in-game sound effects and an SFX timeline triggered along `GakuMotion` playback time. (Requires `GakuLoader`) | — | 2026-12-05 |
 
