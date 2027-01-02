@@ -2,7 +2,7 @@
 
 # Gaku-Mod-Tools MOD ディレクトリ
 
-> 最終更新日：2026-12-27
+> 最終更新日：2027-01-02
 
 『学園アイドルマスター』（PC DMM版）向けのオープンソース MOD、プラグイン、ローダー、および開発ツールのコミュニティディレクトリです。
 
@@ -108,6 +108,7 @@
 | [gakumas-rehearsal-automation](https://github.com/Taka499/gakumas-rehearsal-automation) | DMM版『学園アイドルマスター』向けのアリーナ演習バックグラウンド自動撮影ツール。 | — | 2026-09-24 |
 | [MaaGakumas](https://github.com/KiraKasumi/MaaGakumas) | MaaFramework（Windows Win32 コントローラ）ベースの自動化モジュール。GakumasBench 向けに LLM 強化学習およびベンチマーク環境との連携を提供。 | — | 2026-11-25 |
 | [GakuAutoTools](https://github.com/crested-ezios/GakuAutoTools) | GakuLoader ABI v1 ベースのバックグラウンド自動化、仮想入力、UI 検査、動的 stdio MCP サーバー、および宣言的フローランナー。（要 `GakuLoader`） | — | 2026-12-09 |
+| [GakuDebugger](https://github.com/54yq/GakuDebugger) | MCP 経由で Unity のシーン内オブジェクトを調べ、キャラクターのボーンとカメラの動きを継続的に記録し、D3D11 の描画コールを解析するツール。（要 `GakuLoader`、`GakuAutoTools`） | — | 2027-01-02 |
 | [ghl-maa-bridge](https://github.com/yzhouwang/ghl-maa-bridge) | GHL（Gakumas Headless Lab）の戦略・意思決定器を `MaaGakumasu` へリアルタイム橋渡しする通信・デッキ台帳ツール。（`MaaGakumasu` と併用） | — | 2026-11-29 |
 | [Gakumancy](https://github.com/minase-chihiro/gakumancy) | 『学園アイドルマスター』DMM PC版向けデスクトップアシスタント。ワンクリックデイリー、自動プロデュース、研修、アイドルへの道機能を提供。 | — | 2026-12-09 |
 | [Gakumas-State](https://github.com/sino87/Gakumas-State) | 『学園アイドルマスター』DMM版の現在画面やプレイ状態を読み取るための C# 開発ライブラリ。 | — | 2026-12-03 |

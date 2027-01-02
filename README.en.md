@@ -2,7 +2,7 @@
 
 # Gaku-Mod-Tools Mod Directory
 
-> Last updated: 2026-12-27
+> Last updated: 2027-01-02
 
 A community directory of open-source mods, plugins, loaders, and development tools for *Gakuen Idolmaster* (PC DMM) (学園アイドルマスター / Gakuen IDOLM@STER).
 
@@ -108,6 +108,7 @@ Projects do not need to belong to the `Gaku-Mod-Tools` organization or depend on
 | [gakumas-rehearsal-automation](https://github.com/Taka499/gakumas-rehearsal-automation) | Background auto-screenshot tool for Arena rehearsals in *Gakuen Idolmaster* DMM. | — | 2026-09-24 |
 | [MaaGakumas](https://github.com/KiraKasumi/MaaGakumas) | MaaFramework (Windows Win32 controller) automation module providing LLM RL and benchmark environment interaction for GakumasBench. | — | 2026-11-25 |
 | [GakuAutoTools](https://github.com/crested-ezios/GakuAutoTools) | `GakuLoader` ABI v1 background automation, virtual input, UI inspection, dynamic stdio MCP server, and declarative flow runner. (Requires `GakuLoader`) | — | 2026-12-09 |
+| [GakuDebugger](https://github.com/54yq/GakuDebugger) | Inspect Unity scene objects, sample character bones and cameras over time, and analyze D3D11 draw calls via MCP. (Requires `GakuLoader` and `GakuAutoTools`) | — | 2027-01-02 |
 | [ghl-maa-bridge](https://github.com/yzhouwang/ghl-maa-bridge) | Real-time bridge and deck ledger tool connecting GHL (Gakumas Headless Lab) policies/deciders to `MaaGakumasu`. (Works with `MaaGakumasu`) | — | 2026-11-29 |
 | [Gakumancy](https://github.com/minase-chihiro/gakumancy) | Desktop assistant for *Gakuen Idolmaster* DMM PC offering one-click dailies, auto-Produce, Training, and Idol Road automation. | — | 2026-12-09 |
 | [Gakumas-State](https://github.com/sino87/Gakumas-State) | C# library for reading current UI screen and gameplay state in *Gakuen Idolmaster* DMM. | — | 2026-12-03 |
