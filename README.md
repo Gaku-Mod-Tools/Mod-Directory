@@ -2,7 +2,7 @@
 
 # Gaku-Mod-Tools 模组目录
 
-> 最后维护时间：2026-12-27
+> 最后维护时间：2027-01-02
 
 面向《学园偶像大师》（学園アイドルマスター / Gakuen IDOLM@STER）PC DMM 版的开源模组、插件、加载器及开发工具社区目录。
 
@@ -111,6 +111,7 @@
 | [gakumas-rehearsal-automation](https://github.com/Taka499/gakumas-rehearsal-automation) | 面向 DMM 版《学园偶像大师》的竞技场演习后台自动截图工具。 | — | 2026-12-27 |
 | [MaaGakumas](https://github.com/KiraKasumi/MaaGakumas) | 基于 MaaFramework（Windows Win32 控制器）的自动化模块，为 GakumasBench 提供 LLM 强化学习与基准测试环境交互支持。 | — | 2026-11-25 |
 | [GakuAutoTools](https://github.com/crested-ezios/GakuAutoTools) | 基于 GakuLoader ABI v1 的后台自动化、虚拟输入、UI 探测、动态 stdio MCP 服务与声明式流程运行器。（依赖 `GakuLoader`） | — | 2026-12-14 |
+| [GakuDebugger](https://github.com/54yq/GakuDebugger) | 通过 MCP 检查 Unity 场景对象，连续采样角色骨骼与相机，并分析 D3D11 绘制记录。（依赖 `GakuLoader` 和 `GakuAutoTools`） | — | 2027-01-02 |
 | [ghl-maa-bridge](https://github.com/yzhouwang/ghl-maa-bridge) | 将 GHL（Gakumas Headless Lab）策略与决策器实时桥接至 `MaaGakumasu` 的实时通信与卡组账本工具。（配合 `MaaGakumasu`） | — | 2026-11-29 |
 | [Gakumancy](https://github.com/minase-chihiro/gakumancy) | 面向《学园偶像大师》DMM PC 版的桌面助手，提供一键日常、自动育成、研修与偶像之路功能。 | — | 2026-12-09 |
 | [Gakumas-State](https://github.com/sino87/Gakumas-State) | 用于读取《学园偶像大师》DMM 版当前界面与游玩状态的 C# 开发库。 | — | 2026-12-16 |
